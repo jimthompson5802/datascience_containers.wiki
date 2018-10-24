@@ -10,3 +10,4 @@
 - [ ] spyder container
 - [ ] Postgres container
 - [ ] Stand-alone Spark with JAVA container
+- [ ] Test out Kubernetes/Swarm for personal use
