@@ -7,4 +7,5 @@
 - [ ] Document set up procedure
 - [ ] pyspark container
 - [ ] combined jupyter notebook and studio container
+- [ ] spyder container
 - [ ] Postgres container
