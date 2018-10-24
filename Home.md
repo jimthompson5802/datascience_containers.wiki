@@ -7,6 +7,7 @@
 - [ ] Document set up procedure
 - [ ] Stand-alone Spark with Anaconda Python (PySpark) container
 - [ ] combined jupyter notebook and studio container
+- [ ] Refactor jpynb container to create separate Anaconda Python 2.7 image
 - [ ] spyder container
 - [ ] Postgres container
 - [ ] Stand-alone Spark with JAVA container
