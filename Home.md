@@ -9,6 +9,8 @@
 - [ ] combined jupyter notebook and studio image
 - [ ] Refactor jpynb container to create separate Anaconda Python 2.7 image
 - [ ] Anaconda Python spyder image
+- [ ] Computer vision image (Anaconda Python with OpenCV)
+- [ ] Kaggle competition image (Jupyter Notebook Anaconda Python with xgboost, lightgbm, TensoFlow(cpu) and Model Stacking Workbench)
 - [ ] Postgres image
 - [ ] Stand-alone Spark with JAVA container image
 - [ ] Test out Kubernetes/Swarm for personal use
