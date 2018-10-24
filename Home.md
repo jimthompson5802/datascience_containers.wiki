@@ -5,7 +5,8 @@
 - [x] Added support to run containers from any location
 - [ ] Re-enable authentication for Jupyter notebook
 - [ ] Document set up procedure
-- [ ] pyspark container
+- [ ] Stand-alone Spark with Anaconda Python (PySpark) container
 - [ ] combined jupyter notebook and studio container
 - [ ] spyder container
 - [ ] Postgres container
+- [ ] Stand-alone Spark with JAVA container
