@@ -1,5 +1,7 @@
 `docker stack deploy --compose-file jpynb/to/docker-compose.yml jpynb`
 
+`docker stack down jpynb`
+
 `docker stack services jpynb`
 
 
