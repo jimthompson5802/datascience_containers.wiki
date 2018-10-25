@@ -10,6 +10,7 @@
 - [ ] Refactor jpynb container to create separate Anaconda Python 2.7 image
 - [ ] Anaconda Python spyder image
 - [ ] Computer vision image (Anaconda Python with OpenCV)
+- [ ] Add common data science R packages: caret, etc. to Rstudio Server image
 - [ ] Kaggle competition image (Jupyter Notebook Anaconda Python with xgboost, lightgbm, TensoFlow(cpu) and Model Stacking Workbench)
 - [ ] Postgres image
 - [ ] Stand-alone Spark with JAVA container image
