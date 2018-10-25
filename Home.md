@@ -4,9 +4,8 @@
 
 ## TODO 
 - [ ] Refactor jpynb container to create separate Anaconda Python 2.7 image
-- [ ] Re-enable authentication for Jupyter notebook
 - [ ] Document set up procedure
-- [ ] combined jupyter notebook and studio image
+- [ ] combined jupyter notebook and rstudio image
 - [ ] Anaconda Python spyder image
 - [ ] Computer vision image (Anaconda Python with OpenCV)
 - [ ] Add common data science R packages: caret, etc. to Rstudio Server image
