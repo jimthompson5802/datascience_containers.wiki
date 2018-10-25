@@ -5,3 +5,4 @@
 
 `kubectl get svc -o json`
 
+`kubectl delete jpynb`
