@@ -6,3 +6,33 @@ optional script file `set_env_variables` used to set environment variables need 
 # set required environment variables
 export ENV_VARIABLE=the_value
 ```
+
+## Setup for running on AWS
+Launch ec2 instance with AWS Linux (not Linux 2 at this time, missing yum install for docker)
+
+Login into ec2 instance as ec2-user and execute following commands:
+```
+# apply latest patches
+sudo yum update -y 
+
+# install required packages
+sudo yum install -y git \
+   jq \
+   docker
+
+# install docker-compose
+udo curl -L "https://github.com/docker/compose/releases/download/1.22.0/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+sudo chmod +x /usr/local/bin/docker-compose
+
+# start docker service
+sudo service docker start
+
+# add docker group to ec2-user
+sudo usermod -a -G docker ec2-user
+
+# reboot to allow docker group change to take effect
+sudo reboot 
+
+```
+
+After reboot generate or set_env_variables scripts as needed for the data science containers.
