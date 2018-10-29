@@ -14,6 +14,9 @@ export ENV_VARIABLE=the_value
 ```
 
 ## Setup for running on AWS
+
+Set up [foxy-proxy in Chrome browser](https://github.com/jimthompson5802/datascience_containers/blob/master/proxy_config/foxyproxy-settings.xml) to allow connection to containers running in AWS.
+
 Launch ec2 instance with AWS Linux (not Linux 2 at this time, missing yum install for docker)
 
 Login into ec2 instance as ec2-user and execute following commands:
