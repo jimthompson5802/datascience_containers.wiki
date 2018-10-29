@@ -41,4 +41,4 @@ git clone https://github.com/jimthompson5802/datascience_containers.git
 ```
 
 
-After reboot generate or set_env_variables scripts as needed for the data science containers.
+After cloning repo setup `set_env_variables` scripts as needed for the data science containers.
