@@ -1,8 +1,8 @@
 ## Usage Notes
 
-`start_dss`, 'stop_dss` and `launch_dss` can be used on both MacOS and AWS ec2 instance.
+`start_dss`, `stop_dss` and `launch_dss` can be used on both MacOS and AWS ec2 instance.
 
-`start_kub`, 'stop_kub` and `launch_kub` limited to only my MacOS.
+`start_kub`, `stop_kub` and `launch_kub` limited to only my MacOS.
 
 
 ## Set up Instructions
