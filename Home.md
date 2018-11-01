@@ -34,6 +34,9 @@ sudo curl -L "https://github.com/docker/compose/releases/download/1.22.0/docker-
      -o /usr/local/bin/docker-compose
 sudo chmod +x /usr/local/bin/docker-compose
 
+# get docker container specifications
+git clone https://github.com/jimthompson5802/datascience_containers.git
+
 # start docker service
 sudo service docker start
 
