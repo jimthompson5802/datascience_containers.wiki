@@ -14,3 +14,5 @@ sudo pkill -SIGHUP dockerd
 # Test nvidia-smi with the latest official CUDA image
 docker run --runtime=nvidia --rm nvidia/cuda:9.0-base nvidia-smi
 ```
+
+It appears for v 12.0 AMI, docker and nvidia-docker2 already part of the AMI
