@@ -16,3 +16,6 @@ docker run --runtime=nvidia --rm nvidia/cuda:9.0-base nvidia-smi
 ```
 
 It appears for v 12.0 AMI, docker and nvidia-docker2 already part of the AMI
+
+## TensorFlow GPU support required
+https://www.tensorflow.org/install/gpu
