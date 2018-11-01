@@ -5,6 +5,7 @@ https://aws.amazon.com/machine-learning/amis/
 
 ## Nvidia-docker extension
 https://hub.docker.com/r/nvidia/cuda/
+
 https://github.com/NVIDIA/nvidia-docker
 ```
 # install extensions
