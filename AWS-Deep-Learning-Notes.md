@@ -26,3 +26,6 @@ It appears for v 12.0 AMI, docker and nvidia-docker2 already part of the AMI
 
 ## TensorFlow GPU support required
 https://www.tensorflow.org/install/gpu
+
+## Known Issues:
+* Chrome browser freezes during training run.  Appears to be a [known issue](https://forums.fast.ai/t/jupyter-notebook-dies-freezes-during-training/2651).  One work-around is to use Safari browser.  Another seems to be using another [tool for the progress bar](https://github.com/keras-team/keras/issues/4880).
