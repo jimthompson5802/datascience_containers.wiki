@@ -2,6 +2,9 @@
 Deep Learning Base AMI (Amazon Linux) Version 12.0 (ami-094a8df7b15678100)
 https://aws.amazon.com/machine-learning/amis/
 
+## CUDA Docker Containers
+docker pull nvidia/cuda:9.0-base-centos7
+docker pull nvidia/cuda:9.0-cudnn7-devel-centos7
 
 ## Nvidia-docker extension
 https://hub.docker.com/r/nvidia/cuda/
