@@ -12,6 +12,8 @@ docker pull nvidia/cuda:9.0-cudnn7-devel-centos7
 https://hub.docker.com/r/nvidia/cuda/
 
 https://github.com/NVIDIA/nvidia-docker
+
+https://gitlab.com/nvidia/cuda
 ```
 # install extensions
 # Install nvidia-docker2 and reload the Docker daemon configuration
