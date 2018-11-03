@@ -36,4 +36,4 @@ Enable [docker-compose to run nvidia-docker runtime](https://stackoverflow.com/q
 https://www.tensorflow.org/install/gpu
 
 ## Known Issues:
-* Chrome browser freezes during training run.  Appears to be a [known issue](https://forums.fast.ai/t/jupyter-notebook-dies-freezes-during-training/2651).  One work-around is to use Safari browser.  Another seems to be using another [tool for the progress bar](https://github.com/keras-team/keras/issues/4880).
+* Chrome browser freezes during training run.  Appears to be a [known issue](https://forums.fast.ai/t/jupyter-notebook-dies-freezes-during-training/2651).  Work-arounds: reduce verbosity of messages generated during training, use Safari browser, or using another [tool for the progress bar](https://github.com/keras-team/keras/issues/4880).
