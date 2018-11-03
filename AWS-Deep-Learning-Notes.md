@@ -28,7 +28,7 @@ sudo pkill -SIGHUP dockerd
 docker run --runtime=nvidia --rm nvidia/cuda:9.0-base nvidia-smi
 ```
 
-It appears for v 12.0 AMI, docker and nvidia-docker2 already part of the AMI
+It appears for AWS Deep Learning AMI v12.0, docker and nvidia-docker2 already part of the AMI
 
 Enable [docker-compose to run nvidia-docker runtime](https://stackoverflow.com/questions/47465696/how-do-i-specify-nvidia-runtime-from-docker-compose-yml).
 
