@@ -16,6 +16,8 @@ Overview of Nvidia Docker: https://github.com/NVIDIA/nvidia-docker
 CUDA Image Dockerfile Source: https://gitlab.com/nvidia/cuda
 
 CUDA Sample Source: https://github.com/NVIDIA/cuda-samples
+
+### nvidia-docker2
 ```
 # install extensions
 # Install nvidia-docker2 and reload the Docker daemon configuration
