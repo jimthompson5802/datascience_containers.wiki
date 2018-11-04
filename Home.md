@@ -7,7 +7,7 @@
 
 ## Set up Instructions
 
-optional script file `set_env_variables` used to set environment variables need by each services.  This file is located in the same directory as the docker-compose.yml for each service. Current use of this script file is to set login credentials for the data science stack.  Specific environment variables are stack specific.  Example syntax,
+optional script file `set_env_variables` used to set environment variables required by each services.  This file is located in the same directory as the docker-compose.yml for each service. Current use of this script file is to set login credentials for the data science stack.  Specific environment variables are stack specific.  Example syntax,
 ```
 # set required environment variables
 export ENV_VARIABLE=the_value
@@ -15,8 +15,9 @@ export ENV_VARIABLE=the_value
 
 ## Setup for running on AWS
 
-Set up [foxy-proxy in Chrome browser](https://github.com/jimthompson5802/datascience_containers/blob/master/proxy_config/foxyproxy-settings.xml) to allow connection to containers running in AWS.  Use dynamic port forwarding in ssh session to AWS ec2 instance.
+Set up [foxy-proxy in Chrome browser](https://github.com/jimthompson5802/datascience_containers/blob/master/proxy_config/foxyproxy-settings.xml) to allow browser connections to containers running in AWS.  Use dynamic port forwarding in ssh session to AWS ec2 instance.
 
+### Not Deep Learning AMI
 Launch ec2 instance with AWS Linux (not Linux 2 at this time, missing yum install for docker)
 
 Login into ec2 instance as ec2-user and execute following commands:
@@ -47,6 +48,16 @@ sudo usermod -a -G docker ec2-user
 sudo reboot 
 
 ```
+
+### Deep Learning AMI
+
+Version 12 of AMI has `docker` and `nvidia-docker2`
+Edit `/etc/docker/daemon.json` to specify
+
+```
+
+```
+
 Clone GitHub repo with docker containers: 
 ```
 git clone https://github.com/jimthompson5802/datascience_containers.git
