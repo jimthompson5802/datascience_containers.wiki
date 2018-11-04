@@ -17,7 +17,7 @@ export ENV_VARIABLE=the_value
 
 Set up [foxy-proxy in Chrome browser](https://github.com/jimthompson5802/datascience_containers/blob/master/proxy_config/foxyproxy-settings.xml) to allow browser connections to containers running in AWS.  Use dynamic port forwarding in ssh session to AWS ec2 instance.
 
-### Not Deep Learning AMI
+### Non-Deep Learning AMI
 Launch ec2 instance with AWS Linux (not Linux 2 at this time, missing yum install for docker)
 
 Login into ec2 instance as ec2-user and execute following commands:
@@ -51,11 +51,12 @@ sudo reboot
 
 ### Deep Learning AMI
 
-Version 12 of AMI has `docker` and `nvidia-docker2`
-Edit `/etc/docker/daemon.json` to specify
+Version 12 of AMI has `docker` and `nvidia-docker2` pre-installed.
+
+Change docker runtime option to `nvidia` by adding `"default-runtime": "nvidia"` to top-level of configuration file `/etc/docker/daemon.json`.  Then restart the `docker` service:
 
 ```
-
+sudo service docker restart
 ```
 
 Clone GitHub repo with docker containers: 
