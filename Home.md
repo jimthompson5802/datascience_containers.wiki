@@ -54,10 +54,16 @@ sudo reboot
 Deep Learning Base AMI (Amazon Linux) Version 12.0 (ami-094a8df7b15678100)
 https://aws.amazon.com/machine-learning/amis/.  Version 12 of AMI has `docker` and `nvidia-docker2` pre-installed.
 
-Change docker runtime option to `nvidia` by adding `"default-runtime": "nvidia"` to top-level of configuration file `/etc/docker/daemon.json`.  Then restart the `docker` service:
+Change docker runtime option to `nvidia` by adding `"default-runtime": "nvidia"` to top-level of configuration file `/etc/docker/daemon.json`.  Then restart the `docker` service and install `docker-compose`:
 
 ```
+# restart docker service to pick-up new runtime specification
 sudo service docker restart
+
+# install docker-compose
+sudo curl -L "https://github.com/docker/compose/releases/download/1.22.0/docker-compose-$(uname -s)-$(uname -m)" \
+     -o /usr/local/bin/docker-compose
+sudo chmod +x /usr/local/bin/docker-compose
 ```
 
 Clone GitHub repo with docker containers: 
