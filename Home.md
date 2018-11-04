@@ -13,6 +13,8 @@ optional script file `set_env_variables` used to set environment variables requi
 export ENV_VARIABLE=the_value
 ```
 
+Note: [File permissions are handled differently](https://github.com/jimthompson5802/datascience_containers/wiki/File-Permission-Issues-With-Containers-on-MacOS-vs-Linux) when a container is running on MacOS vs Linux.
+
 ## Setup for running on AWS
 
 Set up [foxy-proxy in Chrome browser](https://github.com/jimthompson5802/datascience_containers/blob/master/proxy_config/foxyproxy-settings.xml) to allow browser connections to containers running in AWS.  Use dynamic port forwarding in ssh session to AWS ec2 instance.
