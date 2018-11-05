@@ -7,7 +7,7 @@ Current approach is to have docker assign a random port number to ports defined 
 
 Approach taken for this work is **Option 2** because it limits the kinds of traffic allowed into the VM and provides an encrypted network connection.  This option necessitates the use of a proxy function that facilitates dynamic port tunneling.  
 
-For my work the [foxy-proxy extension in the Chrome browser](https://chrome.google.com/webstore/detail/foxyproxy-standard/gcknhkkoolaabfmlnjonogaaifnjlfnp?hl=en) is workable. The approach taken here is the [same one that AWS recommends for accessing various services on their EMR cluster](https://docs.aws.amazon.com/emr/latest/ManagementGuide/emr-connect-master-node-proxy.html).
+The [foxy-proxy extension in the Chrome browser](https://chrome.google.com/webstore/detail/foxyproxy-standard/gcknhkkoolaabfmlnjonogaaifnjlfnp?hl=en) is workable for this situation. The approach taken here is the [same one that AWS recommends for accessing various services on their EMR cluster](https://docs.aws.amazon.com/emr/latest/ManagementGuide/emr-connect-master-node-proxy.html).
 
 This is the [configuration file used for foxy-proxy](https://github.com/jimthompson5802/datascience_containers/blob/master/aws_config/foxyproxy-settings.xml).  The configuration parameters specify port `8157` as the dynamic port for tunenling, e.g.
 ```
