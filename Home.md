@@ -17,6 +17,7 @@ Note: [File permissions are handled differently](https://github.com/jimthompson5
 
 ## Setup for running on AWS
 
+See [guidance](https://github.com/jimthompson5802/datascience_containers/wiki/Connectivity-To-AWS) for connecting to AWS.
 
 ### Non-Deep Learning AMI
 Launch ec2 instance with AWS Linux (not Linux 2 at this time, missing yum install for docker)
