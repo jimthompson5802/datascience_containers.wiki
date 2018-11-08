@@ -32,6 +32,5 @@ Use the appropriate script for the **User Data** option when launching the ec2 i
 ```
 git clone https://github.com/jimthompson5802/datascience_sample.git
 ```
-After cloning repo setup `set_env_variables` scripts as needed for the data science containers.
 
-After set up, create directory or git clone source code for data science experiments.  Use `start_dss`, 'stop_dss` and `launch_dss` to start, stop and provide information to connect to container.
+After set up, create directory or git clone source code for data science experiments.  Use `start_dss`, 'stop_dss`.
