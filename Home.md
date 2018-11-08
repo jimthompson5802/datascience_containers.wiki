@@ -19,58 +19,18 @@ Note: [File permissions are handled differently](https://github.com/jimthompson5
 
 See [guidance](https://github.com/jimthompson5802/datascience_containers/wiki/Connectivity-To-AWS) for connecting to AWS.
 
-### Non-Deep Learning AMI
-Launch ec2 instance with AWS Linux (not Linux 2 at this time, missing yum install for docker)
+Bootstrap scripts are available to customize ec2 instances to run the docker images.  There are two versions of the scrips.  One is to be used for non-gpu ec2 instance.  The other for gpu ec2 instances.
 
-Login into ec2 instance as ec2-user and execute following commands:
+|Instance Type|Bootstrap script|
+|-------------|----------------|
+|non-gpu|bootstrap_awslinux_ami|
+|gpu|bootstrap_deeplearning_ami|
+
+Use the appropriate script for the **User Data** option when launching the ec2 instance.
+
+## Download repo of sample code
 ```
-# apply latest patches
-sudo yum update -y 
-
-# install required packages
-sudo yum install -y git \
-   jq \
-   docker
-
-# install docker-compose
-sudo curl -L "https://github.com/docker/compose/releases/download/1.22.0/docker-compose-$(uname -s)-$(uname -m)" \
-     -o /usr/local/bin/docker-compose
-sudo chmod +x /usr/local/bin/docker-compose
-
-# get docker container specifications
-git clone https://github.com/jimthompson5802/datascience_containers.git
-
-# start docker service
-sudo service docker start
-
-# add docker group to ec2-user
-sudo usermod -a -G docker ec2-user
-
-# reboot to allow docker group change to take effect
-sudo reboot 
-
-```
-
-### Deep Learning AMI
-
-Deep Learning Base AMI (Amazon Linux) Version 12.0 (ami-094a8df7b15678100)
-https://aws.amazon.com/machine-learning/amis/.  Version 12 of AMI has `docker` and `nvidia-docker2` pre-installed.
-
-Change docker runtime option to `nvidia` by adding `"default-runtime": "nvidia"` to top-level of configuration file `/etc/docker/daemon.json`.  Then restart the `docker` service and install `docker-compose`:
-
-```
-# restart docker service to pick-up new runtime specification
-sudo service docker restart
-
-# install docker-compose
-sudo curl -L "https://github.com/docker/compose/releases/download/1.22.0/docker-compose-$(uname -s)-$(uname -m)" \
-     -o /usr/local/bin/docker-compose
-sudo chmod +x /usr/local/bin/docker-compose
-```
-
-Clone GitHub repo with docker containers: 
-```
-git clone https://github.com/jimthompson5802/datascience_containers.git
+git clone https://github.com/jimthompson5802/datascience_sample.git
 ```
 After cloning repo setup `set_env_variables` scripts as needed for the data science containers.
 
