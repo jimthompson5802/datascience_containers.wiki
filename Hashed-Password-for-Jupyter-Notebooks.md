@@ -1,5 +1,7 @@
 # Create Hashed Password for Jupyter Notebooks
 
+#                     **------DEPRECATED------**
+
 One method to set up the hash password is to run the following:
 ```
 python -c"from notebook.auth import passwd;print(passwd('the_password_I_want'))"
