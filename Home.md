@@ -1,4 +1,4 @@
-![Concept Overview](https://github.com/jimthompson5802/datascience_containers/blob/master/presentation/docker_containers)
+![Concept Overview](https://github.com/jimthompson5802/datascience_containers/blob/master/presentation/docker_containers.png)
 
 ## Usage Notes
 
