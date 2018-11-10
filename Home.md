@@ -1,3 +1,5 @@
+![Concept Overview](https://github.com/jimthompson5802/datascience_containers/blob/master/presentation/docker_containers)
+
 ## Usage Notes
 
 `start_dss`, `stop_dss` and `launch_dss` can be used on both MacOS and AWS ec2 instance.
