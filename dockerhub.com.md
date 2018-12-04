@@ -8,6 +8,8 @@ docker tag jpynb dsimages/jpynb
 # push to docker hub
 docker push dsimages/jpynb
 
+docker logout
+
 ```
 
 Pulling images from dochub.com and make them usable
